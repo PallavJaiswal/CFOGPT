@@ -166,9 +166,14 @@ export default function Home() {
       </section>
 
       <footer className="border-t py-8" style={{ borderColor: "var(--line)" }}>
-        <div className="max-w-6xl mx-auto px-6 text-xs flex flex-wrap gap-2 justify-between" style={{ color: "var(--muted)" }}>
-          <span>Portfolio project — not affiliated with any employer.</span>
-          <span className="font-mono">Next.js · TypeScript · statistics-first AI</span>
+        <div className="max-w-6xl mx-auto px-6 flex flex-col gap-3">
+          <div className="text-xs flex flex-wrap gap-2 justify-between" style={{ color: "var(--muted)" }}>
+            <span>Portfolio project — not affiliated with any employer.</span>
+            <span className="font-mono">Next.js · TypeScript · statistics-first AI</span>
+          </div>
+          <div className="text-xs leading-relaxed" style={{ color: "var(--muted)" }}>
+            This public demo runs AI Insights &amp; Chat on a free Groq model, capped at 2 generations per browser. The self-hosted version runs on Claude (Anthropic) with no cap — see the README to run it locally.
+          </div>
         </div>
       </footer>
     </div>
